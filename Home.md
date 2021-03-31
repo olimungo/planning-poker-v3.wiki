@@ -1,54 +1,61 @@
-# > PlanningPoker
+# User's guide
 
-Planning Poker is a Web application build as a tool for estimating users' requests as described by the Scrum toolbox.
+## $ Registration
 
-The app includes 2 main views which are automatically synchronised:
+By surfing to http://pp.mungo.eu, you'll be redirected to the Board. This is the main view of the application. It shows the connected pigs, the workflow of the planning poker session and the final results. It is recognisable by the orange color.
 
-- Board: which displays the overview of the planning poker session. Can be a beamer, a laptop, a tablet or any mobile phone.
-- Pig: each participant of the planning poker session uses his own mobile phone for selecting the story's estimate.
+The Board displays a QR-code which contain a URL for starting a _Pig_ session. Each participant or Pig of the Planning poker session has to scan the code and surf to the given URL. In case a Pig is not able to scan the QR-code, a mail with the link can be sent by email by hitting the _paper plane_ icon.
 
-There's no login, the app is based on a unique session id.
+![Board registration](images/board-registration.png "Board registration")
 
-Web site: http://pp.mungo.eu
+When starting a _Pig_ session, any pig may take the control of the session by toggling the upper-right button. Once a pig has taken the control of the session, the toggle button becomes unavailable for other pigs.  
 
-## $ User's guide
+The _Pig view_ is recognisable by the green color.
 
-[Click here](docs/users-guide.md)
+![Board registration](images/pig-registration.png "Pig registration")  
 
-## $ Technologies
+By hitting the avatar icon in the upper-right corner, one may change his name and also specify an email address. This email address will be used to check if a gravatar image is available [(https://www.gravatar.com)](https://www.gravatar.com).
 
-It's an Angular application scaffolded, developped and builded with angular-cli.
+![Board registration](images/pig-avatar.png "Pig avatar")  
 
-There's no back-end, the Angular application is directly connected to a Firebase database and makes great use of Observables for keeping the state of the application.
+On the Board, all the connected pigs are displayed at the bottom of the screen.
 
-The site is totally responsive and can adapt to any device's size.
+![Board registration](images/board-registration-2.png "Board registration")  
+  
+When all participants are connected, the session manager hits the START button in order to start the planning poker session.
 
-Techno summary: Angular4, TypeScript, Firebase, angularfire2, Rxjs, angular2-qrcode, Font-awesome, momentjs, 
+![Board registration](images/pig-session-manager.png "Pig session manager")  
 
-NTDD: No Test Driven Development.  
-:-(
+## $ Rounds and votes 
 
-## $ Development server
+Once started, the session is made of rounds of discussion and votes.
+  
+![Board registration](images/pig-rounds.png "Pig rounds")  
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+Each pig is presented with the classic fibonacci-like sequence and inputs his estimation.
 
-## $ Code scaffolding
+![Board registration](images/pig-voting.png "Pig voting")  
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive/pipe/service/class/module`.
+The Board displays the votes' progress.
 
-## $ Build
+![Board registration](images/board-voting.png "Board voting")  
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `-prod` flag for a production build.
+Once all pigs have voted, the results are displayed on the Board.
 
-## $ Running unit tests
+![Board registration](images/board-results.png "Board results")  
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Then, after having compared the different estimates, the session manager picks the final estimate or go for a second voting round.
 
-## $ Running end-to-end tests
+![Board registration](images/pig-select-final-estimate.png "Pig select final estimate") 
 
-Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
-Before running the tests make sure you are serving the app via `ng serve`.
+## $ Pauses  
 
-## $ Further help
+In between rounds, the session manager may choose to pause the session. The time elapsed during pauses is not accounted in the final duration of the planning poker session.
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
+![Board registration](images/pig-pause.png "Pig pause") 
+
+## $ Final results  
+
+In between rounds, the session manager may hit the END button which will trigger the display of the final results on the Board. A mail with the final results may be sent by hitting the _paper plane_ icon.
+
+![Board registration](images/board-final-results.png "Pig pause") 
