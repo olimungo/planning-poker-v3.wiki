@@ -1,8 +1,10 @@
 # $ Registration
 
-By surfing to http://pp.mungo.eu, you'll be redirected to the Board. This is the main view of the application. It shows the connected pigs, the workflow of the planning poker session and the final results. It is recognisable by the orange color.
+By surfing to http://pp.mungo.eu, you'll be redirected to the Board. This is the main view of the application. It shows the connected pigs, the state of the planning poker session and the final results. It is recognisable by the orange color.
 
-The Board displays a QR-code which contain a URL for starting a _Pig_ session. Each participant or Pig of the Planning poker session has to scan the code and surf to the given URL. In case a Pig is not able to scan the QR-code, a mail with the link can be sent by email by hitting the _paper plane_ icon.
+![board-registration](https://github.com/olimungo/planning-poker/blob/documentation/docs/images/board-registration.png = 250x)
+
+The Board displays a QR-code which contain a URL for starting a _Pig_ session. Each participant or Pig of the planning poker session has to scan the code and surf to the given URL. In case a Pig is not able to scan the QR-code, a mail with the link can be sent by email by hitting the _paper plane_ icon.
 
 ![xxx](https://github.com/olimungo/planning-poker/blob/master/public/logo512.png)
 
