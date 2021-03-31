@@ -17,6 +17,7 @@ A quote from the 12 principles Agile Manifesto will be displayed for 10 seconds.
 By hitting the avatar icon in the upper-right corner, one may change his name and also specify an email address. This email address will be used to get a gravatar image, if available [(https://www.gravatar.com)](https://www.gravatar.com).
 
 <img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/pig-badge-form.png" width="700">
+<img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/pig-badge-image.png" width="700">
 
 On the Board, all the connected pigs are displayed at the bottom of the screen.
 
