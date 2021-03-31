@@ -1,6 +1,4 @@
-# User's guide
-
-## $ Registration
+# $ Registration
 
 By surfing to http://pp.mungo.eu, you'll be redirected to the Board. This is the main view of the application. It shows the connected pigs, the workflow of the planning poker session and the final results. It is recognisable by the orange color.
 
@@ -26,7 +24,7 @@ When all participants are connected, the session manager hits the START button i
 
 ![Board registration](images/pig-session-manager.png "Pig session manager")  
 
-## $ Rounds and votes 
+# $ Rounds and votes 
 
 Once started, the session is made of rounds of discussion and votes.
   
@@ -48,13 +46,13 @@ Then, after having compared the different estimates, the session manager picks t
 
 ![Board registration](images/pig-select-final-estimate.png "Pig select final estimate") 
 
-## $ Pauses  
+# $ Pauses  
 
 In between rounds, the session manager may choose to pause the session. The time elapsed during pauses is not accounted in the final duration of the planning poker session.
 
 ![Board registration](images/pig-pause.png "Pig pause") 
 
-## $ Final results  
+# $ Final results  
 
 In between rounds, the session manager may hit the END button which will trigger the display of the final results on the Board. A mail with the final results may be sent by hitting the _paper plane_ icon.
 
