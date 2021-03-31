@@ -4,7 +4,7 @@ By surfing to http://pp.mungo.eu, you'll be redirected to the Board. This is the
 
 The Board displays a QR-code which contain a URL for starting a _Pig_ session. Each participant or Pig of the Planning poker session has to scan the code and surf to the given URL. In case a Pig is not able to scan the QR-code, a mail with the link can be sent by email by hitting the _paper plane_ icon.
 
-![xxx](/public/logo512.png)
+![xxx](https://github.com/olimungo/planning-poker/blob/master/public/logo512.png)
 
 ![Board registration](images/board-registration.png "Board registration")
 
