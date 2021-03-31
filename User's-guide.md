@@ -6,8 +6,6 @@ The Board displays a QR-code which contain a URL for starting a _Pig_ session. E
 
 <img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/board-registration.png" width="700">
 
-When starting a _Pig_ session, any pig may take the control of the session by toggling the upper-right button. Once a pig has taken the control of the session, the toggle button becomes unavailable for other pigs.  
-
 The _Pig view_ is recognisable by the green color.
 
 <img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/pig-registration-quote.png" width="700">
@@ -19,11 +17,15 @@ By hitting the avatar icon in the upper-right corner, one may change his name an
 <img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/pig-badge-form.png" width="700">
 <img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/pig-badge-image.png" width="700">
 
+When starting a _Pig_ session, any pig may take the control of the session by toggling the upper-right button. Once a pig has taken the control of the session, the toggle button becomes unavailable for other pigs.  
+
+<img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/pig-registration-scrum-master.png" width="700">
+
 On the Board, all the connected pigs are displayed at the bottom of the screen.
 
-![Board registration](images/board-registration-2.png "Board registration")  
+<img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/board-registration-pigs.png" width="700">
   
-When all participants are connected, the session manager hits the START button in order to start the planning poker session.
+When all participants are connected, the Scrum Master hits the START button in order to start the planning poker session.
 
 ![Board registration](images/pig-session-manager.png "Pig session manager")  
 
