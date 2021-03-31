@@ -2,7 +2,7 @@
 
 By surfing to http://pp.mungo.eu, you'll be redirected to the Board. This is the main view of the application. It shows the connected pigs, the state of the planning poker session and the final results. It is recognisable by the orange color.
 
-The Board displays a QR-code which contain a URL for starting a _Pig_ session. Each participant or Pig of the planning poker session has to scan the code and surf to the given URL. In case a Pig is not able to scan the QR-code, a mail with the link can be sent by email by hitting the _paper plane_ icon.
+The Board displays a QR-code which contain a URL for starting a _Pig_ session. Each participant or Pig of the planning poker session has to scan the code and surf to the given URL. In case a Pig is not able to scan the QR-code, a mail with the link can be sent by email by hitting the _paper plane_ button.
 
 <img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/board-registration.png" width="700">
 
@@ -12,13 +12,11 @@ The _Pig view_ is recognisable by the green color.
 
 <img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/pig-registration-quote.png" width="700">
 
-A quote from the 12 principles Agile Manifesto will be displayed for 10 seconds. Unless the pig hits the Close or Pause button.
+A quote from the 12 principles Agile Manifesto will be displayed for 10 seconds. Unless the pig hits the Close or Pause button. 
 
-![Board registration](images/pig-registration.png "Pig registration")  
+By hitting the avatar icon in the upper-right corner, one may change his name and also specify an email address. This email address will be used to get a gravatar image, if available [(https://www.gravatar.com)](https://www.gravatar.com).
 
-By hitting the avatar icon in the upper-right corner, one may change his name and also specify an email address. This email address will be used to check if a gravatar image is available [(https://www.gravatar.com)](https://www.gravatar.com).
-
-![Board registration](images/pig-avatar.png "Pig avatar")  
+<img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/pig-badge-form.png" width="700">
 
 On the Board, all the connected pigs are displayed at the bottom of the screen.
 
