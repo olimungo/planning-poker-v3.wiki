@@ -6,6 +6,8 @@ The Board displays a QR-code which contain a URL for starting a _Pig_ session. E
 
 ![Board registration](images/board-registration.png "Board registration")
 
+![Board registration2](public/logo512.png "Board registration2")
+
 When starting a _Pig_ session, any pig may take the control of the session by toggling the upper-right button. Once a pig has taken the control of the session, the toggle button becomes unavailable for other pigs.  
 
 The _Pig view_ is recognisable by the green color.
