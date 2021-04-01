@@ -10,14 +10,14 @@ The _Pig view_ is recognisable by the green color.
 
 <img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/pig-registration-quote.png" width="700">
 
-A quote from the 12 principles Agile Manifesto will be displayed for 10 seconds. Unless the pig hits the Close or Pause button. 
+A random quote from the 12 principles Agile Manifesto will be displayed for 10 seconds. Unless the pig hits the Close or Pause button. 
 
 By hitting the avatar icon in the upper-right corner, one may change his name and also specify an email address. This email address will be used to get a gravatar image, if available [(https://www.gravatar.com)](https://www.gravatar.com).
 
 <img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/pig-badge-form.png" width="700">
 <img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/pig-badge-image.png" width="700">
 
-When starting a _Pig_ session, any pig may take the control of the session by toggling the upper-right button. Once a pig has taken the control of the session, the toggle button becomes unavailable for other pigs.  
+When starting a _Pig_ session, any pig may take the control of the session by toggling the lower-right button and becoming Scrum Master. Once a pig has taken the control of the session, the toggle button becomes unavailable for other pigs.  
 
 <img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/pig-registration-scrum-master.png" width="700">
 
