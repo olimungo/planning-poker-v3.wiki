@@ -27,7 +27,7 @@ On the Board, all the connected pigs are displayed at the bottom of the screen.
   
 When all participants are connected, the Scrum Master hits the START button in order to start the planning poker session.
 
-![Board registration](images/pig-session-manager.png "Pig session manager")  
+<img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/pig-discussion.png" width="700">
 
 # $ Rounds and votes 
 
