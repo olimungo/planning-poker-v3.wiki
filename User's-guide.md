@@ -32,16 +32,13 @@ When all participants are connected, the Scrum Master hits the START button in o
 # $ Rounds and votes 
 
 Once started, the session is made of rounds of discussion and votes.
-  
-![Board registration](images/pig-rounds.png "Pig rounds")  
+When the Scrum Master click on _VOTE_, each pig is presented with the classic fibonacci-like sequence and inputs his estimation.
 
-Each pig is presented with the classic fibonacci-like sequence and inputs his estimation.
-
-![Board registration](images/pig-voting.png "Pig voting")  
+<img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/pig-vote.png" width="700"> 
 
 The Board displays the votes' progress.
 
-![Board registration](images/board-voting.png "Board voting")  
+<img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/board-vote-pending.png" width="700"> 
 
 Once all pigs have voted, the results are displayed on the Board.
 
