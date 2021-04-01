@@ -56,7 +56,7 @@ In between rounds, the session manager may choose to pause the session.
 
 # $ Final results  
 
-In between rounds, the Scrum Master may hit the _END_ button which will trigger the display of the final results on the Board. A mail with the final results may be sent by hitting the _paper plane_ button.
+In between rounds, the Scrum Master may hit the _END_ button which will trigger the display of the final results on the Board and on each pig device. A mail with the final results may be sent by hitting the _paper plane_ button.
 
 <img src="https://github.com/olimungo/planning-poker/blob/master/docs/images/board-final-results.png" width="700">
 <img src="https://github.com/olimungo/planning-poker/blob/master/docs/images/pig-final-results.png" width="700">
