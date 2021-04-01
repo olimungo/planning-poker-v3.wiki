@@ -25,7 +25,7 @@ On the Board, all the connected pigs are displayed at the bottom of the screen.
 
 <img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/board-registration-pigs.png" width="700">
   
-When all participants are connected, the Scrum Master hits the START button in order to start the planning poker session.
+When all participants are connected, the Scrum Master hits the _START_ button in order to start the planning poker session.
 
 <img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/pig-discussion.png" width="700">
 
@@ -50,13 +50,13 @@ Then, after having compared the different estimates, the Scrum Master picks the 
 
 # $ Pauses  
 
-In between rounds, the session manager may choose to pause the session. The time elapsed during pauses is not accounted in the final duration of the planning poker session.
+In between rounds, the session manager may choose to pause the session.
 
 <img src="https://github.com/olimungo/planning-poker/blob/master/docs/images/pig-pause.png" width="700">
 
 # $ Final results  
 
-In between rounds, the session manager may hit the END button which will trigger the display of the final results on the Board. A mail with the final results may be sent by hitting the _paper plane_ button.
+In between rounds, the Scrum Master may hit the _END_ button which will trigger the display of the final results on the Board. A mail with the final results may be sent by hitting the _paper plane_ button.
 
 <img src="https://github.com/olimungo/planning-poker/blob/master/docs/images/board-final-results.png" width="700">
 <img src="https://github.com/olimungo/planning-poker/blob/master/docs/images/pig-final-results.png" width="700">
