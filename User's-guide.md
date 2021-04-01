@@ -1,3 +1,7 @@
+# $ Introduction
+
+Are you involved or committed? Here's the fable about the chicken and the pig: https://www.wikiwand.com/en/The_Chicken_and_the_Pig
+
 # $ Registration
 
 By surfing to https://planning-poker-af648.web.app, you'll be redirected to the Board. This is the main view of the application. It shows the connected pigs, the state of the planning poker session and the final results. It is recognisable by the orange color.
