@@ -32,30 +32,31 @@ When all participants are connected, the Scrum Master hits the START button in o
 # $ Rounds and votes 
 
 Once started, the session is made of rounds of discussion and votes.
-When the Scrum Master click on _VOTE_, each pig is presented with the classic fibonacci-like sequence and inputs his estimation.
+When the Scrum Master click on _VOTE_, each pig is presented with the classic fibonacci-like sequence and inputs its estimation.
 
-<img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/pig-vote.png" width="700"> 
+<img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/pig-vote.png" width="700">
 
 The Board displays the votes' progress.
 
-<img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/board-vote-pending.png" width="700"> 
+<img src="https://github.com/olimungo/planning-poker/blob/documentation/docs/images/board-vote-pending.png" width="700">
 
 Once all pigs have voted, the results are displayed on the Board.
 
-![Board registration](images/board-results.png "Board results")  
+<img src="https://github.com/olimungo/planning-poker/blob/master/docs/images/board-final-estimate.png" width="700">
 
-Then, after having compared the different estimates, the session manager picks the final estimate or go for a second voting round.
+Then, after having compared the different estimates, the Scrum Master picks the final estimate or go for a second voting round.
 
-![Board registration](images/pig-select-final-estimate.png "Pig select final estimate") 
+<img src="https://github.com/olimungo/planning-poker/blob/master/docs/images/pig-vote-final-estimate.png" width="700">
 
 # $ Pauses  
 
 In between rounds, the session manager may choose to pause the session. The time elapsed during pauses is not accounted in the final duration of the planning poker session.
 
-![Board registration](images/pig-pause.png "Pig pause") 
+<img src="https://github.com/olimungo/planning-poker/blob/master/docs/images/pig-pause.png" width="700">
 
 # $ Final results  
 
-In between rounds, the session manager may hit the END button which will trigger the display of the final results on the Board. A mail with the final results may be sent by hitting the _paper plane_ icon.
+In between rounds, the session manager may hit the END button which will trigger the display of the final results on the Board. A mail with the final results may be sent by hitting the _paper plane_ button.
 
-![Board registration](images/board-final-results.png "Pig pause") 
+<img src="https://github.com/olimungo/planning-poker/blob/master/docs/images/board-final-results.png" width="700">
+<img src="https://github.com/olimungo/planning-poker/blob/master/docs/images/pig-final-results.png" width="700">
